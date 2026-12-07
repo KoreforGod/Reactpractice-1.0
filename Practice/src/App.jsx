@@ -1,0 +1,18 @@
+import { MainPortrait } from "./sections/MainPortrait";
+import { Sidebar } from "./sections/Sidebar";
+function App() {
+  return (
+    <>
+      <section className="max-h-screen">
+        <div>
+          <MainPortrait></MainPortrait>
+        </div>
+        <div className="">
+          <Sidebar></Sidebar>
+        </div>
+      </section>
+    </>
+  );
+}
+
+export default App;

@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #101828;
+  --color-foreground: #848d96;
+
+  --color-header: #cccccc ;
+  --color-active: #47bbc2 ;
+  
+  --color-border:#242b32;
+}
+@layer base {
+  .font-serif{
+    font-family:"Playfair Display", serif;
+    font-size:60px;
+  }
+  .writings{
+    font-family: Inter, sans-serif;
+    font-size: 20px;
+  }
+
+  .arrangement{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
