@@ -7,7 +7,7 @@ function App() {
         <div>
           <MainPortrait></MainPortrait>
         </div>
-        <div className="">
+        <div className="min-h-screen">
           <Sidebar></Sidebar>
         </div>
       </section>
