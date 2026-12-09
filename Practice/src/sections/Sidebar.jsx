@@ -38,7 +38,7 @@ export const Sidebar = () => {
           <br />
           <p className="writings text-header/60 mt-10">
             He works with a wide variety of technologies and frameworks
-            including but not limited to HTML, CSS, JavaScript, TypeScript, PHP,
+            including but not limited to HTML, CSS, JavaScript, TypeScript, PHP, 
             Python,React.js,Tailwind CSS ,Vite.
           </p>
 
