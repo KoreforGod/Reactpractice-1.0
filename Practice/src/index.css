@@ -23,4 +23,9 @@
     display: grid;
     grid-template-columns: 1fr 1fr;
   }
+
+  .backgroundimage{
+     background-image: url("Practice\public\Practice image.jpg");
+     background-size: cover;
+  }
 }

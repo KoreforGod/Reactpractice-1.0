@@ -7,13 +7,11 @@ export const MainPortrait = () => {
             sticky
             md:w-1/2
             md:max-h-screen
-            md:h-1/2
+            h-1/2
             overflow-hidden
-            cover
+            backgroundimage
             "
-      >
-        <img src="\Practice image.jpg" alt="Odesanya Koretimi" />
-      </div>
+       />
     </>
   );
 };
