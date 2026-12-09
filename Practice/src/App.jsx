@@ -3,7 +3,7 @@ import { Sidebar } from "./sections/Sidebar.jsx";
 function App() {
   return (
     <>
-      <section className="">
+      <section className="max-h-screen">
         <div>
           <MainPortrait></MainPortrait>
         </div>
