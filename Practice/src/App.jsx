@@ -1,5 +1,5 @@
 import { MainPortrait } from "./sections/MainPortrait.jsx";
-import { Sidebar } from "./sections/Sidebar";
+import { Sidebar } from "./sections/Sidebar.jsx";
 function App() {
   return (
     <>
