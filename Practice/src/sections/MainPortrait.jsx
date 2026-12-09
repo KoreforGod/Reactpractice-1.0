@@ -9,6 +9,7 @@ export const MainPortrait = () => {
             md:max-h-screen
             md:h-1/2
             overflow-hidden
+            cover
             "
       >
         <img src="\Practice image.jpg" alt="Odesanya Koretimi" />

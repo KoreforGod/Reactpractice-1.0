@@ -29,30 +29,24 @@ export const Sidebar = () => {
             </h2>
           </div>
           <p className="writings text-header/60">
-            Innovative senior software engineer with 7+ years of experience in
-            developing cutting-edge web and mobile applications. Recognized for
-            technical leadership, mentoring capabilities, and expertise in
-            JavaScript, PHP, and Dart. Passionate about fostering developer
-            communities and driving technological advancements.
+            Innovative senior software engineer with 3+ months of experience in
+            developing simple web and mobile applications. Recognized for his
+            simple designs, and expertise in Html and CSS. Passionate about
+            fostering developer communities and driving technological
+            advancements.
           </p>
-          <p className="writings text-header/60">
+          <br />
+          <p className="writings text-header/60 mt-10">
             He works with a wide variety of technologies and frameworks
             including but not limited to HTML, CSS, JavaScript, TypeScript, PHP,
-            Dart, Python, C#, Laravel, FilamentPHP, Livewire, Symfony,
-            WordPress, GoFiber, Adonis.js, Nest.js, React.js, Vue.js, Next.js,
-            Nuxt.js, Tailwind CSS, Alpine.js, jQuery, Flutter, Masonite,
-            ASP.NET, MySQL, PostgreSQL, SQLite, Firebase, Convex, MongoDB,
-            Memcached, Redis, Linux, GraphQL, WebSocket, OpenAPI/Swagger,
-            JSON:API, Git, Docker, Kubernetes, AWS, Google Cloud Platform,
-            Digital Ocean, CPanel, Parcel, Vite, Webpack, Agile, Scrum, &
-            Test-Driven Development (TDD).{" "}
+            Python,React.js,Tailwind CSS ,Vite.
           </p>
 
           <div className="mt-18 arrangement">
             {/* <ChevronsRight /> */}
             <p>
               <a
-                href="https://www.linkedin.com/in/devhammed"
+                href="https://www.linkedin.com/in/oluwakoretimi-odesanya-00a0a6449?utm_source=share_via&utm_content=profile&utm_medium=member_android"
                 className="writings text-header/60 hover:text-active"
               >
                 LinkedIn
@@ -60,77 +54,77 @@ export const Sidebar = () => {
             </p>
             <p>
               <a
-                href="https://stackoverflow.com/users/8540949/hammed-oyedele"
+                href="https://stackoverflow.com/users/33278358/oluwakoretimi-odesanya"
                 className="writings text-header/60 hover:text-active"
               >
                 StackOverflow
               </a>
             </p>
-            <p>
+            {/* <p>
               <a
-                href="https://hammed.dev/blog"
+                href="#"
                 className="writings text-header/60 hover:text-active"
               >
                 Blog
               </a>
-            </p>
-            <p>
+            </p> */}
+            {/* <p>
               <a
-                href="https://codepen.io/devhammed"
+                href="#"
                 className="writings text-header/60 hover:text-active"
               >
                 Codepen
               </a>
-            </p>
-            <p>
+            </p> */}
+            {/* <p>
               <a
-                href="https://www.imdb.com/user/p.swl3z5cdwikltb2ulfuwcvxgeu"
+                href="#"
                 className="writings text-header/60 hover:text-active"
               >
                 IMDB
               </a>
-            </p>
+            </p> */}
             <p>
               <a
-                href="https://github.com/devhammed"
+                href="https://github.com/KoreforGod"
                 className="writings text-header/60 hover:text-active"
               >
                 GitHub
               </a>
             </p>
-            <p>
+            {/* <p>
               <a
-                href="profile.codersrank.io/user/devhammed"
+                href="#"
                 className="writings text-header/60 hover:text-active"
               >
                 CodersRank
               </a>
-            </p>
+            </p> */}
             <p>
               <a
-                href="https://x.com/devhammed"
+                href="https://x.com/Koretimi_on_God"
                 className="writings text-header/60 hover:text-active"
               >
                 Twitter
               </a>
             </p>
             <p>
-              <a href="" className="writings text-header/60 hover:text-active">
+              <a href="koretimiodesanya@gmail.com" className="writings text-header/60 hover:text-active">
                 Email
               </a>
             </p>
-            <p>
+            {/* <p>
               <a
-                href="https://hammed.dev/resume.pdf"
+                href="#"
                 className="writings text-header/60 hover:text-active"
               >
                 Resume
               </a>
-            </p>
+            </p> */}
           </div>
 
           <div className="mt-15">
-            <p className="text-header">Copyright © 2026, Hammed Oyedele.</p>
+            <p className="text-header">Copyright © 2026, Odesanya Koretimi.</p>
           </div>
         </div>
       </div>
