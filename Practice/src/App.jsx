@@ -1,4 +1,4 @@
-import { MainPortrait } from "./sections/MainPortrait";
+import { MainPortrait } from "./sections/MainPortrait.jsx";
 import { Sidebar } from "./sections/Sidebar";
 function App() {
   return (
