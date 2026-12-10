@@ -3,11 +3,11 @@ import { Sidebar } from "./sections/Sidebar";
 function App() {
   return (
     <>
-      <section className="max-h-screen">
-        <div>
+      <section className="max-w-screen overflow-hidden">
+        <div className="sm:h-1/2">
           <MainPortrait></MainPortrait>
         </div>
-        <div className="min-h-screen">
+        <div>
           <Sidebar></Sidebar>
         </div>
       </section>

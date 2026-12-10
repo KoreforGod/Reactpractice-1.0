@@ -6,7 +6,7 @@ export const Sidebar = () => {
       <div
         className="
             bg-background
-            md:max-h-screen  
+            md:h-screen  
             md:float-right
             md:overflow-scroll
             md:w-1/2

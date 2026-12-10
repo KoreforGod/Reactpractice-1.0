@@ -4,14 +4,15 @@ export const MainPortrait = () => {
       <div
         className="
             md:float-left
-            sticky
+            md:sticky
             md:w-1/2
-            md:max-h-screen
-            h-1/2
+            md:h-screen
+            h-100
             overflow-hidden
-            backgroundimage
             "
-       />
+       >
+        <img src="\Practice_image.jpg" alt="Odesanya Koretimi" className="h-full w-full object-cover" />
+      </div>
     </>
   );
 };

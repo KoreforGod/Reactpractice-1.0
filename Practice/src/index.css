@@ -25,7 +25,7 @@
   }
 
   .backgroundimage{
-     background-image: url("Practice\public\Practice image.jpg");
+     background-image: url("\Practice_image.jpg");
      background-size: cover;
   }
 }
