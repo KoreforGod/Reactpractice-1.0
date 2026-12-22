@@ -10,7 +10,7 @@ export default defineConfig({
     apply: 'serve',
   },
 
-  base: "/Practice",
+  // base: "/Practice",
   plugins: [react(), tailwindcss()],
   // server: {
   //   open: true,
